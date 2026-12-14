@@ -1,15 +1,14 @@
-<h1 align="center">Hola, soy Gelen 🙋‍♀️</h1>
+<h1 align="center">Hola, soy Gelen </h1>
 <img src="./Portada/fondoazul.png" alt="Imagen destacada de mi perfil en LinkedIn" style="width:100%; max-width:400px; border-radius:10px; margin-bottom:20px;">
 
  
-<p align="center"> Soy una apasionada del desarrollo de aplicaciones 🚀 en constante aprendizaje 📚.  <p align="center">
-<p align="center"> Me encanta aprender nuevas tecnologías 🧠 y expandir mis conocimientos 👩‍💻. <p align="center">
+<p align="center"> Soy Técnico Superior en desarrollo de aplicaciones en constante aprendizaje 📚 👩‍💻.  <p align="center">
 
-## 🛠️ Entre mis habilidades puedo destacar:
+## Entre mis habilidades puedo destacar:
 
-- 💻 Lenguajes como **Java** y **Kotlin** (Tambien he trabajado con **C#** para desarrollo de videojuegos en Unity 👾​🎮) 
-- 🗄️ Gestión de bases de datos como **PostgreSQL** y **MySQL**  
-- 🧰 Entornos de desarrollo como **Android Studio**📲​, **Visual Studio**, **Unity** y **Eclipse**🌘
+- Lenguajes como **Java** y **Kotlin** (Tambien he trabajado con **C#** para desarrollo de videojuegos en Unity 👾​🎮) 
+- Gestión de bases de datos como **PostgreSQL** y **MySQL**  
+- Entornos de desarrollo como **Android Studio**📲​, **Visual Studio**, **Unity** y **Eclipse**🌘
 
 ## Puedes explorar mas de mi trabajo *A continuación ⬇️*
 <table>
@@ -24,7 +23,7 @@
   </a>
   <p>
     Proyecto personal: un reproductor de música que permite explorar contenido desde Spotify y reproducirlo desde YouTube. 
-    También puedes guardar tus canciones y artistas favoritos, y crear listas de reproducción personalizadas. 🎧🎵🌈
+    También puedes guardar tus canciones y artistas favoritos, y crear listas de reproducción personalizadas. 🎧🎵
   </p>
 </div>                                                                            
   </td>
